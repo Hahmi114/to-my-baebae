@@ -1,0 +1,301 @@
+<!--컴퓨터학과 20220757 김하음-->
+<!DOCTYPE html>
+<html lang = "ko">
+    <head>
+        <title>배함커플 일대기</title>
+        <meta charset="UTF-8">
+        <meta name="author" content="김하음">
+        <link href="css/style13.css" type="text/css" rel="stylesheet">
+        <style>
+            * {
+                text-decoration: none;
+            }
+            body {
+                background-color: #fff7f9; /* 코리락쿠마 연핑크 */
+            }
+            header > h1 {
+                text-align : center;
+                font-size : 3em;
+                font-family : 맑은고딕;
+                color : #6f4e37;
+                text-shadow : 3px 3px #f8c8d8;
+                position: relative;
+            }
+            footer {
+                text-align: center;
+                font-size: 1.2em;
+                color : #6f4e37;
+                font-weight: bolder;
+            }
+            nav {
+                color : #6f4e37;
+                text-transform : uppercase;
+                text-align : center;
+                font-size : 2em;
+            }
+            #배배소개, #배배자랑, #배배위시 {
+                color : #6f4e37;
+                text-transform : uppercase;
+                text-align : center;
+                font-size : 1.3em;
+            }
+           header ul { list-style-type: "♡ ";}
+           hr {
+                border: none;
+                height: 4px;
+                background-color: #f3d6dc;
+                border-radius: 8px;
+                margin: 45px 0;
+            }
+            #소개, #자랑, #위시 {
+                line-height : 2em;
+                text-indent : 50px;
+                font-size: 1.1em;
+                color : #b08d6b;
+            }
+            span1 {
+                font-family : 맑은고딕;
+                color : #e07a9a;
+                font-weight : bolder;
+                font-size : 1.1em;
+            } 
+            span3 {
+                font-family : 맑은고딕;
+                color : #a9c07a ;
+                font-weight : bolder;
+                font-size : 1.1em;
+            } 
+            span2 {
+                font-family : 맑은고딕;
+                color :#f0c76a;
+                font-weight : bolder;
+                font-size : 1.1em;
+            }
+            span4 {
+                font-family : 맑은고딕;
+                color : #e84a5f;
+                font-weight : bolder;
+                font-size : 1.1em;
+            }
+            ol {
+                list-style-type : upper-roman;
+                list-style-position : inside;
+            }
+            dd {
+                font-family: 맑은고딕;
+                color:#b08d6b
+            }
+            dt {
+                font-weight : bolder;
+                color : #a9c07a;
+                font-size : 1.5em
+            }
+           a[href] {
+                font-weight: bolder;
+                font-size: 2em;
+                text-decoration: none;
+                text-align: center;
+            }
+
+            /* 소개합니다 */
+            a[href="#배배소개"] {
+                color: #e889a8;   /* 핑크 */
+            }
+
+            /* 자랑합니다 */
+            a[href="#배배자랑"] {
+                color: #f0c76a;   /* 허니 */
+            }
+
+            /* 원합니다 */
+            a[href="#배배위시"] {
+                color: #a9c07a;   /* 말차 */
+            }
+
+            /* ===== 이미지 추가용 ===== */
+            img {
+                border-radius: 25px;
+            }
+            .header-left {
+                position: absolute;
+                left: 25%;
+                top: -5px;
+                width: 180px;
+            }
+            .header-right {
+                border-radius: 15px;
+                position: absolute;
+                right: 25%;
+                top: -5px;
+                width: 180px;
+            }
+            .img-left {
+                float: left;
+                width: 230px;
+                margin: 10px;
+            }
+            .img-left2 {
+                float: left;
+                width: 280px;
+                margin: 10px;
+                margin-top: 30px;
+            }
+            .img-right {
+                float: right;
+                width: 240px;
+                margin: 10px;
+            }
+            .img-big {
+                float: right;
+                width: 200px;
+                margin: 20px;
+                margin-top: 80px;
+            }
+            .img-big2 {
+                float: right;
+                width: 200px;
+                margin: 30px;
+            }
+            .clear {
+                clear: both;
+            }
+            .footer-img {
+                width: 200px;
+                display: block;
+                margin: 20px auto;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>
+                <img src="Photo2.jpg" class="header-left">
+                <br>
+                TO. MY BaeBae
+                <br>
+                <br>
+                <img src="Photo1.jpg" class="header-right">
+            </h1>
+            <hr>
+            <nav>
+                <h3>~하미미가 우리 배배를~</h3>
+            </nav>      
+            <ul>
+             <li><a href="#배배소개">소개합니다!</a></li>
+             <li><a href="#배배자랑">자랑합니다!</a></li>
+             <li><a href="#배배위시">원합니다!</a></li>
+            </ul> 
+        </header>
+        <hr>
+        <section>
+            <p><h3 id="배배소개"><nav>♡ 우리 배배를 <span1>소개합니다! </span1>♡</nav></h3></p>
+
+            <img src="Photo3_소개.jpg" class="img-right">
+
+            <p id="소개">
+            <br>안녕하세요! 저희 배배는 <span1>2005년 1월 28일</span1>에 태어났습니다!<br>배배는 이제 동덕여자대학교 <small>아동학과</small>3학년이 됩니다. 
+            <br>우리 배배의 별명은 <span1>배코굼, 똥배, 비서영, 백돼지, 원싱이, 배딱지, 롱깨벌, 배똥딱, 아르마딜로</span1> 등등... 아주 다양합니다!
+            <br>배배의 mbti는 <em>ISTP</em>입니다. <small>그래서 원래 아주아주 무심한 여자였습니다...ㅠㅠ</small>
+            <br>우리 배배는 노래를 아주 잘 부릅니다! <small>얼사랑 보컬입니다! 무려 보컬 세션장!</small>
+            <br>우리 배배는 아주아주 잘 먹습니다! 처음에는 배배의 먹성에 놀라기도 했습니다... 지금은 먹성이 조금 줄어 슬픕니다...
+            <br>우리 배배는 학습형 로맨티스트입니다ㅎㅎ 처음에는 그냥 아이.였지만, 무려 지금은! <span1>"로맨티스트시다!"</span1> 이 말입니다!</p>
+
+            <div class="clear"></div>
+        </section>
+        <hr>
+        <section>
+            <p><h3 id="배배자랑"><nav>♡ 우리 배배를 <span2>자랑합니다! </span2>♡</nav></h3></p>
+
+            <img src="Photo4_다정.jpg" class="img-left">
+
+           <p id="자랑">
+                <br>울 배배는 항상 <span2>다정</span2>합니다. <small>원래는 정말 무심했어요... 제가 (사귀기 전부터 예정되었던...)</small> 요상한 술집에 다녀온 걸 말했는데도, 다음엔 말하고 갔다오라며;; 사람 속을 뒤집어 놓는 기행을 보이기도 했어요...
+                <br>그렇지만 이제는 정말! 다정합니다! 제 컵이 비면, 물을 채워주고요. 소담유부에 가면, 늘 새우 2개를 저에게 줍니다.
+                <br>사진을 찍을 땐 늘 앞으로 나와주고ㅎㅎ <small>왼얼사인 저를 위해...</small>늘 오른쪽에 가서 사진을 찍습니다.
+                <br>또 저의 모든 투정을 다 받아주고, 심지어 그 투정을 오히려 귀엽다고 해줍니다.
+                <br>또 제가 불안해져서, 가끔 이상한 소리를 해두 배배는 그런 불안까지 행복으로 바꾸어 말해줍니다.
+                <br>그리고 항상 짐은 다 자기가 들겠다고 합니다. 제가 짐을 들기라도 하면, 바로 채가고, 제가 짐을 드는 것을 오히려 서운하게 생각하는 듯 싶습니다...
+                <br>제가 먹고 싶다고 하면, 말만 해주겠다. 사주겠다. 하지않고, 정말 만들어주고, 정말 사서 가져다주는 그런 사람입니다.
+                <br>우리 배배는 자기는 부족해도, 늘 저는 채워주려고 하는 그런 다정한 사람입니다. <br>
+                <div class="clear"></div>
+                <img src="Photo5_사랑.jpg" class="img-right"> </p>
+
+            <p id="자랑">
+                <br>울 배배는 항상 <span2>느껴지는 사랑</span2>을 줍니다. <small>가끔 불안형 자아가 나오는 하미미의 맞춤형 연인인 것 같습니다 ㅎㅎ</small>
+                <br>저는 사랑이 보이지 않고, 들리지 않고, 만져지지 않으면 불안해져서 XX병을 발사하기도 합니다...
+                <br>하지만 배배는 저의 이런 점을 깨닫고 나서는, 절대 저를 불안하지 않게 해줍니다.
+                <br>배배는 항상 저에게 사랑을 보여줍니다. <small>장난치를 나를 바라보는 표정에서도, 춥다고 하면 바로 침대에서 일어나는 행동에서도, 내가 먹고 싶은 요리를 해주는 모습에서도 배배의 사랑은 보입니다.</small>
+                <br>배배는 항상 저에게 사랑을 들려줍니다. <small>내가 미워!라고 해도 그래도 나는 사랑해~라고 말해주고, 설레는 노래들을 불러주고, 투정을 보려도 하미야~ 불러주고, 잘못하지 않았어도 먼저 미안해~라고 말해줍니다.</small>
+                <br>배배는 항상 저에게 사랑을 만질 수 있게 해줍니다. <small>중국에 가는 2주 동안 매일 내가 만질 수 있는 편지를 써주고, 먹고 싶고, 가지고 싶은 것을 말하면 조용히 기억해뒀다가 제 손에 쥐어줍니다.</small>
+                <br>
+                <div class="clear"></div>
+                
+                <img src="Photo6_소중.png" class="img-left2"> </p>
+
+            <p id="자랑">
+                <br>울 배배는 저에게 <span2>가장 소중한 사람</span2>입니다. <small>그 무엇과도 바꾸고 싶지 않은 존재... 내 사람!</small>
+                <br>맛있는 걸 보면, 배배가 생각납니다.
+                <br>가고 싶은 곳이 생기면, 그곳을 간 내 상상 속에는 무조건 배배가 내 옆에 있습니다.
+                <br>좋은 게 보이면, 나중에 돈 벌어서 배배를 사줘야 겠다는 생각이 듭니다.
+                <br>배배가 먹고 싶다고 말하면, 뭐든지 만들어주고 싶고, 뭐든지 사주고 싶습니다.
+                <br>내가 그리는 미래에는, 미래의 내 옆에는 배배가 있어야 합니다!
+                <br>누가 배배를 해친다고 하면, 나는 정말로 그 사람을 없앨 수도 있습니다.
+                <br>배배와 나, 둘 중 누군가 다쳐야 한다면, 그건 내가 되면 좋겠습니다.
+                <br>내가 잃어야 배배가 얻을 수 있다고 하면, 당연히 잃어도 좋을 것 같습니다.
+                <br>배배는 나에게 정말, 가장 소중한 사람입니다.
+                <div class="clear"></div>
+            </p>
+        </section>
+        <hr>
+        <section>
+            <p><h3 id="배배위시"><nav>♡ 우리 배배를 <span3>원합니다! </span3>♡</nav></h3></p>
+
+            <img src="Photo7.jpg" class="img-big">
+            <img src="Photo8.jpg" class="img-big2">
+            <img src="Photo9.jpg" class="img-big">
+
+            <p id="위시">
+            <br>[ 배배와 하미미가 앞으로 하기 원하는 것! ] <br> <br> </p>
+            
+           <dl>
+                <dt>국내 여행 같이 가주기!</dt>
+                <dd>제주도 가고 싶어! 부산 가고 싶어! 대전 또 가고 싶어! 강릉 가고 싶어!</dd>
+                <dt>해외 여행 같이 가주기!</dt>
+                <dd>일본 오사카두 아오모리두 가고 싶어! 베트남 나트랑 가고 싶어! ... 나중에는 유럽까지! 프랑스, 독일, 이탈리아... 그리고 미국도!!!</dd>
+                <dt>롯데월드 같이 가주기!</dt>
+                <dd>배배랑 교복입고 롯데월드 돌아다니고 싶어... 내 소원!ㅎㅎ</dd>
+                <dt>바다 같이 가주기!</dt>
+                <dd>우리가 아직도 바다를 같이 본 적이 없다는 사실... 믿어집니까?!?! 같이 바다보면서 걸으면 너무 좋겠다아...ㅎㅎ</dd>
+                <dt>펜션이나 캠핑 같이 떠나기!</dt>
+                <dd>아무~~~것도 안 하고 넷플릭스보고, 고기 구워 먹으묜서...~~</dd>
+                <dt>두쫀쿠 같이 만들기!</dt>
+                <img src="Photo10.jpg" class="img-big">
+                <img src="Photo11.jpg" class="img-big2">
+                <img src="Photo12.jpg" class="img-big">
+                <dd>나 같이 두쫀쿠 너무너무 만들고 싶어!!! 카다이프는 대체할 수 있대... 거지인 우리두 할 수 있어ㅎㅎ</dd>
+                <dt>광화문 코스 같이 가주기!</dt>
+                <dd>같이 하음코스 돌면서... 교보문고에서 서로에게 추천하고 싶은 책 선물해주고 싶어 ㅎㅎ</dd>
+                <dt>수영장 같이 가주기!</dt>
+                <dd>여름에 같이 워터파크 가고 시퍼~ 여름에 시원~하게 놀러가자!</dd>
+                <dt>등산 같이 가주기!</dt>
+                <dd>이거 진짜지인~짜 같이 해보고 싶어! 가까운 산도 좋고, 먼 산도 좋고 ㅎㅎ 언젠가 해보자!</dd>
+                <dt>꽃 구경 같이 가주기!</dt>
+                <dd>벚꽃도, 튤립도, 유채꽃도, 프리지아도 꼭 같이 보러 가자ㅎㅎ</dd>
+                <dt>심야영화 같이 봐주기!</dt>
+                <dd>늦게 우리만 있는 영화관에서 조용~하게 영화보고 싶어! 끝나고는 조용히 산책하고, 찜질방 가고 싶어ㅎㅎ</dd>
+            </dl>
+            
+            </div>
+             <p id="위시">
+            <br>이거 말구두 같이 하고 싶은 거 천지인데~ 기억이 안 나서 못 쓴 것 뿐이야아~ㅎㅎ... 
+            <br>하고 싶은 게 생기면 언제든 같이 하고, 가고 싶은 곳 생기면 언제든 같이 가자!
+            <br>사랑해애~
+            </p>
+        </section>
+        <hr>
+        <footer style="text-align : center;">
+            <P>!배함 사랑 <span4>영원히</span4>! <br>2025.02.12 ~ ing</P>
+            <img src="Photo13.jpg" class="footer-img">
+        </footer>
+    </body>
+</html>
